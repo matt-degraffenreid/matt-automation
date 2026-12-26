@@ -62,7 +62,7 @@ The built-in [VECTOR intake](references/vector-intake.md) accepts workflow cards
 
 | Skill | Stage in /to-auto | Touchpoint(s) the skill has | Autonomous substitute |
 |---|---|---|---|
-| chief-of-staff | not used | A long-running session coordinating subagents and schedules toward a goal, in dialogue with the user | `/to-auto` is already the coordinator; a second one on the same run would be a second orchestrator. |
+| ea | not used | An executive assistant session delegating work to subagents and maintaining a wiki in dialogue with the user | `/to-auto` is already the coordinator; a second one on the same run would be a second orchestrator. |
 | claude-handoff | not used | Hands the conversation to a fresh background agent | The ledger plus the re-entry protocol already make any fresh context resumable; a handoff agent would be a second orchestrator on the same run. |
 | loop-me | not used | Grills the user to specify their own recurring workflows | It designs loops with a human; a recurring `/to-auto` driven by `goal.mjs next` is the loop. |
 | software-factory | not used | Shared vocabulary for designing a remote software factory with the user (in-progress upstream, user-invoked only) | Design language for whiteboarding a factory, not a delivery step; `/to-auto` runs locally and keeps its own run, ticket and worktree terms. |
@@ -79,4 +79,3 @@ The built-in [VECTOR intake](references/vector-intake.md) accepts workflow cards
 | kun | routine decisions (KUN.md) | Advises in a persona | Cached per KUN.md § Cache once; terminal authority stays with the actual owner. |
 | research-stack | 3 (first external need) and inside every subagent that looks outside the repo | None | Loaded per FLOWS.md § Research need; bounds and refunds applied per call. |
 | defensive-design | 4 (Design), 7 (Implement), 8 (Review) | Mode must be stated; "do not edit unless authorized" in Review | Mode passed explicitly per call; Implement authority comes from the ticket; evidence state recorded per control. Tier 3 findings that need authority the run lacks are blockers. |
-| zero-tech-debt | 2 (refactor on-ramp), 6 (prefactoring tickets) | "once a deletion is approved"; "stop and recommend a targeted change" for hotfix shapes | Self-approve after the pre-flight passes, log each deletion; hotfix shapes are re-routed to diagnosing-bugs. |
